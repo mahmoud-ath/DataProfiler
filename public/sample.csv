@@ -1,0 +1,15 @@
+id,name,age,department,salary,joined,active,notes
+1,Alice Chen,34,Engineering,95000,2021-03-15,true,
+2,Bob Ortiz,28,Sales,62000,2022-07-01,true,remote
+3,Carla Diaz,,Engineering,105000,2019-11-20,false,
+4,Dan Wu,45,Sales,,2020-01-05,true,
+5,Eva Brown,39,Marketing,71000,2023-02-28,false,
+2,Bob Ortiz,28,Sales,62000,2022-07-01,true,remote
+6,Farid Haddad,31,Engineering,88000,2018-06-11,true,
+7,Greta Lind,52,Marketing,83000,,false,
+8,Hugo Silva,26,,54000,2024-01-08,true,contract
+9,Ivy Novak,41,Engineering,,2017-09-30,false,
+10,Jonas Weber,37,Sales,67500,2021-12-01,true,
+5,Eva Brown,39,Marketing,71000,2023-02-28,false,
+11,Kim Park,,Engineering,99000,2016-04-19,true,
+12,Luis Romero,29,Marketing,58000,2022-03-07,false,remote
